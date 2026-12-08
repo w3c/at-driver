@@ -1,0 +1,3 @@
+selenium==4.50.0
+websockets==17.2
+mypy==2.4.0
